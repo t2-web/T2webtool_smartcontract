@@ -35,37 +35,47 @@ module.exports = {
     hardhat: {
       gasPrice: 875000000,
     },
-    // mumbai: {
-    //   url: process.env.MUMBAI_NODE_URL || "https://rpc-mumbai.matic.today",
-    //   accounts:
-    //     process.env.PRIVATE_KEY !== undefined ? [process.env.PRIVATE_KEY] : [],
-    // },
-    // polygon: {
-    //   url: process.env.RPC_POLYGON_URL || "https://polygon-rpc.com",
-    //   gasPrice: 45000000000,
-    //   accounts:
-    //     process.env.PRIVATE_KEY !== undefined ? [process.env.PRIVATE_KEY] : [],
-    // },
-    // bsc: {
-    //   url: process.env.BSC_NODE_URL,
-    //   accounts:
-    //     process.env.PRIVATE_KEY !== undefined ? [process.env.PRIVATE_KEY] : [],
-    // },
-    // shibuya: {
-    //   url: process.env.ASTAR_NODE_URL,
-    //   accounts:
-    //     process.env.PRIVATE_KEY !== undefined ? [process.env.PRIVATE_KEY] : [],
-    // },
-    // goerli: {
-    //   url: process.env.GOERLI_NODE_URL,
-    //   accounts:
-    //     process.env.PRIVATE_KEY !== undefined ? [process.env.PRIVATE_KEY] : [],
-    // },
-    // sandverse: {
-    //   url: process.env.SAND_VERSE_NODE_URL,
-    //   accounts:
-    //     process.env.PRIVATE_KEY !== undefined ? [process.env.PRIVATE_KEY] : [],
-    // },
+    ethereum: {
+      url: process.env.ETHEREUM_NODE_URL || "",
+      accounts:
+        process.env.PRIVATE_KEY !== undefined ? [process.env.PRIVATE_KEY] : [],
+    },
+    polygon: {
+      url: process.env.POLYGON_NODE_URL || "https://polygon-rpc.com",
+      gasPrice: 45000000000,
+      accounts:
+        process.env.PRIVATE_KEY !== undefined ? [process.env.PRIVATE_KEY] : [],
+    },
+    oasys: {
+      url: process.env.OASYS_NODE_URL || "https://rpc.oasys.games/",
+      accounts:
+        process.env.PRIVATE_KEY !== undefined ? [process.env.PRIVATE_KEY] : [],
+    },
+    bsc: {
+      url: process.env.BSC_NODE_URL,
+      accounts:
+        process.env.PRIVATE_KEY !== undefined ? [process.env.PRIVATE_KEY] : [],
+    },
+    bsc_testnet: {
+      url: process.env.BSC_TESTNET_NODE_URL,
+      accounts:
+        process.env.PRIVATE_KEY !== undefined ? [process.env.PRIVATE_KEY] : [],
+    },
+    shibuya: {
+      url: process.env.ASTAR_SHIBUYA_NODE_URL,
+      accounts:
+        process.env.PRIVATE_KEY !== undefined ? [process.env.PRIVATE_KEY] : [],
+    },
+    astar: {
+      url: process.env.ASTAR_NODE_URL,
+      accounts:
+        process.env.PRIVATE_KEY !== undefined ? [process.env.PRIVATE_KEY] : [],
+    },
+    sandverse: {
+      url: process.env.SAND_VERSE_NODE_URL,
+      accounts:
+        process.env.PRIVATE_KEY !== undefined ? [process.env.PRIVATE_KEY] : [],
+    },
     // mchverse: {
     //   url: process.env.MCH_VERSE_NODE_URL,
     //   accounts:
@@ -76,6 +86,20 @@ module.exports = {
       url: "https://rpc.defi-verse.org/",
       accounts: [process.env.PRIVATE_KEY],
     },
+    defiverse_testnet: {
+      // url: "https://rpc-testnet.defi-verse.org/",
+      url: process.env.DEFIVERSE_TESTNET_NODE_URL,
+      accounts: [process.env.PRIVATE_KEY],
+    },
+    amoy: {
+      url: process.env.AMOY_NODE_URL,
+      accounts: [process.env.PRIVATE_KEY],
+    },
+    oasys_testnet: {
+      url: process.env.OASYS_TESTNET_NODE_URL,
+      accounts:
+        process.env.PRIVATE_KEY !== undefined ? [process.env.PRIVATE_KEY] : [],
+    },
   },
   gasReporter: {
     enabled: process.env.REPORT_GAS !== undefined,
@@ -85,7 +109,7 @@ module.exports = {
     apiKey: {
       "defiverse": "no key",
     },
-    customChains: [      
+    customChains: [
       {
         network: "defiverse",
         chainId: 16116,
